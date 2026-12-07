@@ -23,10 +23,7 @@ vi.mock("node:process", () => {
   };
 });
 
-vi.mock("../Logger.js", async () => {
-  const mock = await import("../__mocks__/Logger.js");
-  return mock;
-});
+vi.mock("../Logger.js");
 
 const Logger = await import("../Logger.js");
 

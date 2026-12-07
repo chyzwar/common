@@ -41,9 +41,7 @@ vi.mock("node:child_process", () => {
   };
 });
 
-vi.mock("../Logger.js", async () => {
-  return import("../__mocks__/Logger.js");
-});
+vi.mock("../Logger.js");
 
 const sigHandlers: Record<string, ((...args: unknown[]) => void)[]> = {};
 vi.spyOn(process, "on").mockImplementation(

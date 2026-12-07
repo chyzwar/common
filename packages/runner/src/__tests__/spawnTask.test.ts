@@ -3,9 +3,7 @@ import { expect, describe, it, vi } from "vitest";
 import register from "../register.js";
 import SpawnError from "../SpawnError.js";
 
-vi.mock("../Logger.js", async () => {
-  return import("../__mocks__/Logger.js");
-});
+vi.mock("../Logger.js");
 
 const { spawnTask } = await import("../spawnTask.js");
 
