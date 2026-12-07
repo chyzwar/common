@@ -1,9 +1,7 @@
 import { expect, describe, it, vi } from "vitest";
 import register from "../register.js";
 
-vi.mock("../Logger.js", async () => {
-  return import("../__mocks__/Logger.js");
-});
+vi.mock("../Logger.js");
 
 const { task } = await import("../task.js");
 

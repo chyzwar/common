@@ -27,9 +27,7 @@ vi.mock("node:child_process", () => {
   };
 });
 
-vi.mock("../Logger.js", async () => {
-  return import("../__mocks__/Logger.js");
-});
+vi.mock("../Logger.js");
 
 const { dockerTask } = await import("../dockerTask.js");
 const { spawn, execSync } = await import("node:child_process");
