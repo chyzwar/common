@@ -17,7 +17,7 @@ Both presets include:
 Differences from `@chyzwar/eslint-config`:
 
 - `no-use-before-define` allows calling function declarations above their definition (`functions: false`)
-- `init-declarations` and `typescript/non-nullable-type-assertion-style` are off; the latter contradicts `no-non-null-assertion`
+- `init-declarations` is off, and so are two rules that contradict others in typescript-eslint's `all`: `typescript/non-nullable-type-assertion-style` (against `no-non-null-assertion`) and `typescript/require-await` (against `promise-function-async`)
 - test files allow `typeof import("./module")` annotations and empty functions
 
 Not carried over: `@stylistic` (format with [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html), whose defaults match it: double quotes, semicolons), and `naming-convention`, `typedef`, `no-type-alias`, which oxlint does not implement.
