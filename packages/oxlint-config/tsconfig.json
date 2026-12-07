@@ -1,0 +1,9 @@
+{
+  "extends": "@chyzwar/tsconfig/lib.json",
+  "compilerOptions": {
+    "types": []
+  },
+  "include": [
+    "src/**/*"
+  ]
+}

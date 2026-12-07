@@ -10,10 +10,14 @@ export default [
       "**/bin/",
       ".yarn/",
       "node_modules/",
+      "packages/oxlint-config/test/fixture/",
     ],
   },
   {
-    files: ["packages/*/examples/**/*.{ts,tsx}"],
+    files: [
+      "packages/*/examples/**/*.{ts,tsx}",
+      "packages/*/test/**/*.ts",
+    ],
     ...tsEslint.configs.disableTypeChecked,
   },
   {

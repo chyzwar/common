@@ -2,6 +2,7 @@ import { defineProject } from "vitest/config";
 
 const projects = [
   "runner",
+  "oxlint-config",
 ];
 
 export default defineProject({
@@ -15,6 +16,7 @@ export default defineProject({
           include: [
             "src/**/*.test.ts",
             "src/**/*.test.tsx",
+            "test/*.test.ts",
           ],
         },
       };

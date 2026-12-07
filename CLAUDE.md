@@ -5,7 +5,7 @@ Guidance for agents working in this repository.
 ## What this is
 
 `@chyzwar/common` — a private Yarn 4 (workspaces) + Lerna-Lite monorepo of reusable, npm-published
-dev configs and tooling. ESM-only (`"type": "module"`), Node > 22, TypeScript 6, ESLint 10, Vitest 4.
+dev configs and tooling. ESM-only (`"type": "module"`), Node 26, TypeScript 6 (typescript-eslint supports < 6.1), ESLint 10, Vitest 5.
 
 Changes here ship to **every downstream consumer** (e.g. the Sancho monorepo pins
 `@chyzwar/eslint-config`, `@chyzwar/runner`, `@chyzwar/tsconfig`). Treat rule/config changes as
@@ -17,6 +17,10 @@ quasi-breaking: land them deliberately and release a new version via Lerna so co
   live in `packages/eslint-config/rules/*.js` (`typescript.js`, `eslint.js`, `stylistic.js`,
   `esm.js`, `jest.js`). Layered on top of `eslint.configs.recommended` + `typescript-eslint`
   (`all` + `strictTypeChecked`), then the local `rules/` overrides win.
+- `@chyzwar/oxlint-config` — oxlint presets mirroring the ESLint ones with native oxc rules only (no
+  `jsPlugins`). Entry points `./node` and `./react`, written in TypeScript and built to `lib/` because
+  consumers import them from `oxlint.config.ts`; rule lists in `src/rules/*.ts`. `test/` lints a fixture
+  through the built presets, so it also catches rules oxlint renames.
 - `@chyzwar/biome-config` — shared Biome config.
 - `@chyzwar/tsconfig` — shared `tsconfig` bases.
 - `@chyzwar/runner` — task runner (the one Sancho's `runner.config.ts` drives via `bun`).
