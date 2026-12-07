@@ -425,7 +425,7 @@ __metadata:
     oxlint-tsgolint: "npm:^7.0.2009"
     typescript: "npm:^6.0.3"
   peerDependencies:
-    oxlint: ^1.97.0
+    oxlint: ^1.96.0
     oxlint-tsgolint: ^7.0.2009
   languageName: unknown
   linkType: soft
