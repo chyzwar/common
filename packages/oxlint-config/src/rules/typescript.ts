@@ -105,7 +105,6 @@ export default {
   "typescript/promise-function-async": "error",
   "typescript/related-getter-setter-pairs": "error",
   "typescript/require-array-sort-compare": "error",
-  "typescript/require-await": "error",
   "typescript/restrict-plus-operands": [
     "error",
     {
@@ -137,6 +136,8 @@ export default {
   "typescript/non-nullable-type-assertion-style": "off",
   "typescript/prefer-enum-initializers": "off",
   "typescript/prefer-readonly-parameter-types": "off",
+  // Contradicts promise-function-async, which keeps every Promise-returning function async
+  "typescript/require-await": "off",
   // Nullable strings, numbers and booleans stay usable as conditions
   "typescript/strict-boolean-expressions": "off",
   // Catch callbacks annotate their error type

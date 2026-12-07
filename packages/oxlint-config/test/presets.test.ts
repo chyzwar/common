@@ -24,7 +24,6 @@ describe("presets", () => {
       "src/math.test.ts vitest(expect-expect)",
       "src/math.test.ts vitest(no-focused-tests)",
       "src/promise.ts typescript(no-floating-promises)",
-      "src/promise.ts typescript(require-await)",
     ]);
   });
 
