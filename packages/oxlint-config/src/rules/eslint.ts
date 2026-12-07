@@ -21,7 +21,6 @@ export default {
 
   "class-methods-use-this": "error",
   "default-param-last": "error",
-  "init-declarations": "error",
   "max-params": ["error", { max: 5 }],
   "no-array-constructor": "error",
   "no-empty-function": "error",
@@ -29,8 +28,9 @@ export default {
     ignoreTypeValueShadow: true,
     ignoreFunctionTypeParameterNameValueShadow: true,
   }],
-  // Type definitions may be used before they are declared
-  "no-use-before-define": ["error", { typedefs: false }],
+  // Function declarations are hoisted, so callers may sit above their helpers;
+  // type definitions may be used before they are declared
+  "no-use-before-define": ["error", { functions: false, typedefs: false }],
   "no-useless-constructor": "error",
   "prefer-destructuring": "error",
 } satisfies DummyRuleMap;

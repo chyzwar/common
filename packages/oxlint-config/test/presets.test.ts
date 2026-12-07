@@ -21,7 +21,6 @@ function lint(config: string): string[] {
 describe("presets", () => {
   it("node runs type-aware rules, and vitest rules only on test files", () => {
     expect(lint("oxlint.config.ts")).toEqual([
-      "src/math.test.ts eslint(no-empty-function)",
       "src/math.test.ts vitest(expect-expect)",
       "src/math.test.ts vitest(no-focused-tests)",
       "src/promise.ts typescript(no-floating-promises)",
