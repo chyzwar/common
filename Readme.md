@@ -54,6 +54,10 @@ module.exports = {
 };
 ```
 
+## @chyzwar/oxlint-config
+
+Oxlint presets mirroring `@chyzwar/eslint-config` with native oxc rules: `node` and `react`. See [its readme](packages/oxlint-config/Readme.md).
+
 ## @chyzwar/runner
 
 It is tool inspired by grunt/gulp and docker-compose
