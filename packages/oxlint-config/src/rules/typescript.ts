@@ -81,7 +81,6 @@ export default {
   "typescript/no-useless-empty-export": "error",
   "typescript/no-var-requires": "error",
   "typescript/no-wrapper-object-types": "error",
-  "typescript/non-nullable-type-assertion-style": "error",
   "typescript/only-throw-error": "error",
   "typescript/parameter-properties": "error",
   "typescript/prefer-as-const": "error",
@@ -134,6 +133,8 @@ export default {
   // Does not play nicely with Promise<void>
   "typescript/no-invalid-void-type": "off",
   "typescript/no-unsafe-type-assertion": "off",
+  // Demands `x!`, which no-non-null-assertion forbids
+  "typescript/non-nullable-type-assertion-style": "off",
   "typescript/prefer-enum-initializers": "off",
   "typescript/prefer-readonly-parameter-types": "off",
   // Nullable strings, numbers and booleans stay usable as conditions

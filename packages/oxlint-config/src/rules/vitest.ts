@@ -27,5 +27,9 @@ export default {
     "vitest/valid-title": "error",
     // Outside the jest set, and untyped mocks are fine in tests
     "vitest/require-mock-type-parameters": "off",
+    // `typeof import("./module")` types vi.importActual and vi.mock factories
+    "typescript/consistent-type-imports": ["error", { disallowTypeAnnotations: false }],
+    // Noop mocks
+    "no-empty-function": "off",
   },
 } satisfies OxlintOverride;
