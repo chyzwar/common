@@ -20,10 +20,13 @@ on:
     types: [closed]
     branches:
       - master
+  # Run by hand right after creating an npm trusted publisher: npm expires it
+  # unless a CI publish uses it within 48 hours.
+  workflow_dispatch:
 
 jobs:
   publish:
-    if: github.event.pull_request.merged == true
+    if: github.event_name == 'workflow_dispatch' || github.event.pull_request.merged == true
     runs-on: ubuntu-latest
     permissions:
       contents: write
