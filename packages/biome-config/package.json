@@ -13,7 +13,7 @@
   },
   "description": "Biome configs",
   "keywords": [
-    "eslint"
+    "biome"
   ],
   "publishConfig": {
     "access": "public"
