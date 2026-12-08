@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.9.0](https://github.com/chyzwar/common/compare/%40chyzwar%2Feslint-config%400.8.2...%40chyzwar%2Feslint-config%400.9.0) (2026-12-08)
+
+### Features
+
+* **eslint-config:** update typescript-eslint 8.75 and @stylistic/eslint-plugin 6 ([a916502](https://github.com/chyzwar/common/commit/a916502557175dfa2606ccf3c46cdbaa8c8eb2bf)) - by @chyzwar
+
 ## [0.8.2](https://github.com/chyzwar/common/compare/@chyzwar/eslint-config@0.8.1...@chyzwar/eslint-config@0.8.2) (2026-06-19)
 
 **Note:** Version bump only for package @chyzwar/eslint-config

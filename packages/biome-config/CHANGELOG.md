@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.4.5](https://github.com/chyzwar/common/compare/%40chyzwar%2Fbiome-config%400.4.4...%40chyzwar%2Fbiome-config%400.4.5) (2026-12-08)
+
+**Note:** Version bump only for package @chyzwar/biome-config
+
 ## [0.4.4](https://github.com/chyzwar/common/compare/@chyzwar/biome-config@0.4.3...@chyzwar/biome-config@0.4.4) (2026-06-19)
 
 **Note:** Version bump only for package @chyzwar/biome-config

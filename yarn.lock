@@ -398,7 +398,23 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@chyzwar/eslint-config@npm:^0.8.2, @chyzwar/eslint-config@workspace:packages/eslint-config":
+"@chyzwar/eslint-config@npm:^0.8.2":
+  version: 0.8.2
+  resolution: "@chyzwar/eslint-config@npm:0.8.2"
+  dependencies:
+    "@eslint/js": "npm:^10.0.1"
+    "@stylistic/eslint-plugin": "npm:^5.10.0"
+    eslint-plugin-jest: "npm:^29.15.2"
+    globals: "npm:^17.6.0"
+    typescript-eslint: "npm:^8.61.1"
+  peerDependencies:
+    eslint: ^10.0.0
+    typescript: ^6.0.0
+  checksum: 10c2/4982cf1447e49e36cb4f995c1c0ef2cc5a5e87bb3394ff0d6977b5eb6ce97b27ae5de2268969b9ced353d8519c1516837c159f97f890647170a23f0a7ab9eac2
+  languageName: node
+  linkType: hard
+
+"@chyzwar/eslint-config@npm:^0.9.0, @chyzwar/eslint-config@workspace:packages/eslint-config":
   version: 0.0.0-use.local
   resolution: "@chyzwar/eslint-config@workspace:packages/eslint-config"
   dependencies:
@@ -473,7 +489,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@chyzwar/runner@workspace:packages/runner"
   dependencies:
-    "@chyzwar/eslint-config": "npm:^0.8.2"
+    "@chyzwar/eslint-config": "npm:^0.9.0"
     "@chyzwar/tsconfig": "npm:^0.4.0"
     "@types/node": "npm:^26.6.11"
     eslint: "npm:^10.16.0"
@@ -492,7 +508,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@chyzwar/sea@workspace:packages/sea"
   dependencies:
-    "@chyzwar/eslint-config": "npm:^0.8.2"
+    "@chyzwar/eslint-config": "npm:^0.9.0"
     "@chyzwar/tsconfig": "npm:^0.4.0"
     "@types/node": "npm:^26.6.11"
     eslint: "npm:^10.16.0"
@@ -2110,6 +2126,22 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@stylistic/eslint-plugin@npm:^5.10.0":
+  version: 5.10.0
+  resolution: "@stylistic/eslint-plugin@npm:5.10.0"
+  dependencies:
+    "@eslint-community/eslint-utils": "npm:^4.9.1"
+    "@typescript-eslint/types": "npm:^8.56.0"
+    eslint-visitor-keys: "npm:^4.2.1"
+    espree: "npm:^10.4.0"
+    estraverse: "npm:^5.3.0"
+    picomatch: "npm:^4.0.3"
+  peerDependencies:
+    eslint: ^9.0.0 || ^10.0.0
+  checksum: 10c2/aa454c67deb5fa28f0c22d08b37c5151c670e0f46c83c23813732c8b0b3095ebb2ae7a1029de3bfcc6510b67c2b805bd3dde103c1b06497aa8eeba13f6cea0cd
+  languageName: node
+  linkType: hard
+
 "@stylistic/eslint-plugin@npm:^6.1.0":
   version: 6.1.0
   resolution: "@stylistic/eslint-plugin@npm:6.1.0"
@@ -2352,7 +2384,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@typescript-eslint/types@npm:8.75.0, @typescript-eslint/types@npm:^8.74.0, @typescript-eslint/types@npm:^8.75.0":
+"@typescript-eslint/types@npm:8.75.0, @typescript-eslint/types@npm:^8.56.0, @typescript-eslint/types@npm:^8.74.0, @typescript-eslint/types@npm:^8.75.0":
   version: 8.75.0
   resolution: "@typescript-eslint/types@npm:8.75.0"
   checksum: 10c2/c263a38c305d4f0e0f99634f1d9fb2e528235531028403b7fae06a29f2d6f54724d96d78607fd580a94f491693abd7d5781c12211046021412d1e2d00fbcaadf
@@ -2523,6 +2555,15 @@ __metadata:
   bin:
     acorn: bin/acorn
   checksum: 10c2/4c9c97515ab9e916735417668cc04fdfa44e0d1d22ac1b1ccb73f1de28e72a4c6e4fb560fd5301413599b637682877ec0a09d17b9ef856cf547c447398776dde
+  languageName: node
+  linkType: hard
+
+"acorn@npm:^8.15.0":
+  version: 8.19.0
+  resolution: "acorn@npm:8.19.0"
+  bin:
+    acorn: bin/acorn
+  checksum: 10c2/5d36b1c69948a8fa92bf8467e9a530550bac9df3c1a4815aff105c597e7e96b7718d2faeab3f0f2a8f85006118779c41b03c938b52ea42b76a7d9b6a115d6e83
   languageName: node
   linkType: hard
 
@@ -3270,6 +3311,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"eslint-plugin-jest@npm:^29.15.2":
+  version: 29.17.4
+  resolution: "eslint-plugin-jest@npm:29.17.4"
+  dependencies:
+    "@typescript-eslint/utils": "npm:^8.0.0"
+  peerDependencies:
+    "@typescript-eslint/eslint-plugin": ^8.0.0
+    eslint: ^8.57.0 || ^9.0.0 || ^10.0.0
+    jest: "*"
+    typescript: ">=4.8.4 <8.0.0"
+  peerDependenciesMeta:
+    "@typescript-eslint/eslint-plugin":
+      optional: true
+    jest:
+      optional: true
+    typescript:
+      optional: true
+  checksum: 10c2/6ad97f6efb991de24ed88c8f8fd2619f3271f9c615345e120d5856cabc83d4b8a8ee613452a8c48fa3e22685a1b1e8d02de0df580b6be4f5d5504023f90fb5a2
+  languageName: node
+  linkType: hard
+
 "eslint-plugin-jest@npm:^29.17.2":
   version: 29.17.2
   resolution: "eslint-plugin-jest@npm:29.17.2"
@@ -3307,6 +3369,13 @@ __metadata:
   version: 3.4.3
   resolution: "eslint-visitor-keys@npm:3.4.3"
   checksum: 10c2/f73f1988a7daed34cb05b52568c9cb22a29c3801a1fa8a3def1bd8f5be516042f3d5b536c02142656c67ac12140dfe087ab98bbd38654ef2c95f64a8cd9ca7c3
+  languageName: node
+  linkType: hard
+
+"eslint-visitor-keys@npm:^4.2.1":
+  version: 4.2.1
+  resolution: "eslint-visitor-keys@npm:4.2.1"
+  checksum: 10c2/f6037b36b4329b84bc1c749d0a5a9fc496f61f5e27fd0f0a312eaf40b5e51f8b5b92551d81c39d221375f51bd595d6e17a77a84e086d18ff8118a27d18b80c05
   languageName: node
   linkType: hard
 
@@ -3362,6 +3431,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"espree@npm:^10.4.0":
+  version: 10.4.0
+  resolution: "espree@npm:10.4.0"
+  dependencies:
+    acorn: "npm:^8.15.0"
+    acorn-jsx: "npm:^5.3.2"
+    eslint-visitor-keys: "npm:^4.2.1"
+  checksum: 10c2/3c0de2d225dc91e9856257127acab75f431735e7174a947c41a36c7ccc25ef84d38b6eb11e926f5155c443afa3338405b3de28ebab3fb99963c28253462f70f1
+  languageName: node
+  linkType: hard
+
 "espree@npm:^11.2.0":
   version: 11.2.0
   resolution: "espree@npm:11.2.0"
@@ -3391,7 +3471,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"estraverse@npm:^5.1.0, estraverse@npm:^5.2.0":
+"estraverse@npm:^5.1.0, estraverse@npm:^5.2.0, estraverse@npm:^5.3.0":
   version: 5.3.0
   resolution: "estraverse@npm:5.3.0"
   checksum: 10c2/6b912279feb83007553ac43e749f0a6d11fdd27ec64e618870818c0f70b2daf2ee4c6a3c56c5e6cdcd80a20bf392eb08c60d15ebec3d327e915e483e19440cbd
@@ -3797,7 +3877,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"globals@npm:^17.15.0":
+"globals@npm:^17.15.0, globals@npm:^17.6.0":
   version: 17.15.0
   resolution: "globals@npm:17.15.0"
   checksum: 10c2/6fbb47b5dd841e2510cb452b865907091d3f8dc479ba100c8d6b6a96902f6b36c4ea8861e8437eb1afb5ba3a704aa84a573a4a8b216ec381c0fcb02b70502790
@@ -5285,7 +5365,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"picomatch@npm:^4.0.7":
+"picomatch@npm:^4.0.3, picomatch@npm:^4.0.7":
   version: 4.0.7
   resolution: "picomatch@npm:4.0.7"
   checksum: 10c2/2ff24d893ce12243124f0d63c5cf4735bc5d34d244196cf0c3f7ccd484b95dd5d906fd96fbe689393165bc2b23bc65aba0179fdbcd6f4f128858e64adb7f84e7
@@ -6079,7 +6159,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript-eslint@npm:^8.75.0":
+"typescript-eslint@npm:^8.61.1, typescript-eslint@npm:^8.75.0":
   version: 8.75.0
   resolution: "typescript-eslint@npm:8.75.0"
   dependencies:

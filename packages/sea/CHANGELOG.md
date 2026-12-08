@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.4.9](https://github.com/chyzwar/common/compare/%40chyzwar%2Fsea%401.4.8...%40chyzwar%2Fsea%401.4.9) (2026-12-08)
+
+**Note:** Version bump only for package @chyzwar/sea
+
 ## [1.4.8](https://github.com/chyzwar/common/compare/@chyzwar/sea@1.4.7...@chyzwar/sea@1.4.8) (2026-06-19)
 
 **Note:** Version bump only for package @chyzwar/sea
