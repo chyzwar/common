@@ -28,7 +28,7 @@ Not carried over: `@stylistic` (format with [oxfmt](https://oxc.rs/docs/guide/us
 yarn add -D oxlint oxlint-tsgolint @chyzwar/oxlint-config
 ```
 
-`oxlint.config.ts` needs Node 22.18 or later.
+`oxlint.config.ts` needs Node 22.18 or later (native type stripping).
 
 ## Usage
 
