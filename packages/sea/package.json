@@ -1,7 +1,6 @@
 {
   "name": "@chyzwar/sea",
   "version": "1.4.9",
-  "packageManager": "yarn@4.1.0",
   "bin": "./bin/sea.js",
   "engines": {
     "node": "> 20.x.x",
