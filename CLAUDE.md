@@ -39,6 +39,25 @@ yarn lerna ...   # versioning / publish via lerna-lite
 
 Conventional commits enforced (commitlint + husky pre-commit `lint-staged`).
 
+## Publishing
+
+CI publishes on every merged PR (rebase merge only): lerna-lite versions the changed packages from
+conventional commits, then publishes from git through npm trusted publishing (OIDC, no token).
+
+Each package needs a GitHub Actions trusted publisher on npmjs.com (package → Settings): repo
+`chyzwar/common`, workflow `publish.yaml`, no environment, "Allow npm publish" ticked. npm expires a new
+trusted publisher 48 hours after creation unless a CI publish uses it; once one has published, it no
+longer expires. A publish by hand does not count.
+
+A new package, or a recreated trusted publisher:
+
+1. Publish the first version by hand (`npm publish --access public` in the package): npm only lets you
+   configure a trusted publisher for a package that exists.
+2. Add the trusted publisher.
+3. Within 48 hours run the Publish workflow by hand: `gh workflow run publish.yaml` (or Actions → Publish
+   → Run workflow).
+4. Check that the package's settings page says Valid, not "Pending validation".
+
 ## ESLint philosophy: truthy/falsy over defensive null checks
 
 The config deliberately favors concise truthy/falsy expressions. To change this, edit
