@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.4.6](https://github.com/chyzwar/common/compare/%40chyzwar%2Fbiome-config%400.4.5...%40chyzwar%2Fbiome-config%400.4.6) (2026-12-08)
+
+### Bug Fixes
+
+* **biome-config:** tag the package biome, not eslint ([3e74973](https://github.com/chyzwar/common/commit/3e749730ac57644f2a8e776c38168a4e58b57198)) - by @chyzwar
+
 ## [0.4.5](https://github.com/chyzwar/common/compare/%40chyzwar%2Fbiome-config%400.4.4...%40chyzwar%2Fbiome-config%400.4.5) (2026-12-08)
 
 **Note:** Version bump only for package @chyzwar/biome-config

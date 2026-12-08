@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.14.4](https://github.com/chyzwar/common/compare/%40chyzwar%2Frunner%400.14.3...%40chyzwar%2Frunner%400.14.4) (2026-12-08)
+
+**Note:** Version bump only for package @chyzwar/runner
+
 ## [0.14.3](https://github.com/chyzwar/common/compare/%40chyzwar%2Frunner%400.14.2...%40chyzwar%2Frunner%400.14.3) (2026-12-08)
 
 **Note:** Version bump only for package @chyzwar/runner

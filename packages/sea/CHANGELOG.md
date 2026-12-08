@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [1.4.10](https://github.com/chyzwar/common/compare/%40chyzwar%2Fsea%401.4.9...%40chyzwar%2Fsea%401.4.10) (2026-12-08)
+
+### Bug Fixes
+
+* **sea:** drop the stale per-package packageManager ([ddba513](https://github.com/chyzwar/common/commit/ddba513372978703da654cfb7da8480f722761d4)) - by @chyzwar
+
 ## [1.4.9](https://github.com/chyzwar/common/compare/%40chyzwar%2Fsea%401.4.8...%40chyzwar%2Fsea%401.4.9) (2026-12-08)
 
 **Note:** Version bump only for package @chyzwar/sea

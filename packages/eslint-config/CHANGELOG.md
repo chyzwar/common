@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.9.1](https://github.com/chyzwar/common/compare/%40chyzwar%2Feslint-config%400.9.0...%40chyzwar%2Feslint-config%400.9.1) (2026-12-08)
+
+### Bug Fixes
+
+* **eslint-config:** accept Node 22 and later in engines ([73b2557](https://github.com/chyzwar/common/commit/73b25574334b72bc871c2eadd55ec6596cbe7b0b)) - by @chyzwar
+
 ## [0.9.0](https://github.com/chyzwar/common/compare/%40chyzwar%2Feslint-config%400.8.2...%40chyzwar%2Feslint-config%400.9.0) (2026-12-08)
 
 ### Features

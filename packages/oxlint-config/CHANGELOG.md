@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.2.1](https://github.com/chyzwar/common/compare/%40chyzwar%2Foxlint-config%400.2.0...%40chyzwar%2Foxlint-config%400.2.1) (2026-12-08)
+
+**Note:** Version bump only for package @chyzwar/oxlint-config
+
 ## 0.2.0 (2026-12-08)
 
 ### Features
