@@ -13,6 +13,9 @@ name: Publish
 #   Job needs id-token: write, trusted publisher is configured per package on npmjs.com
 #   
 #   When publishing public package, publishConfig.access need to be configured
+#
+#   Publish from-package, not from-git: it publishes every version missing from the registry,
+#   so a failed publish is retried by the next merge instead of needing a manual release.
 # 
 
 on:
@@ -67,6 +70,6 @@ jobs:
           --yes
         
         echo "Publish"
-        yarn lerna publish from-git \
+        yarn lerna publish from-package \
           --loglevel debug \
           --yes
