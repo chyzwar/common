@@ -4,6 +4,8 @@ Simple task runner inspired by [just](https://github.com/microsoft/just) and [un
 
 ## Installation
 
+Needs Node 22.18 or later: `runner.config.ts` loads through Node's type stripping.
+
 ```sh
 yarn add @chyzwar/runner
 ```
