@@ -6,7 +6,7 @@
   "license": "MIT",
   "engines": {
     "node": ">= 22",
-    "yarn": "4.x"
+    "yarn": "4.19.0"
   },
   "repository": {
     "type": "git",
