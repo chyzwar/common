@@ -372,7 +372,7 @@ __metadata:
   dependencies:
     "@biomejs/biome": "npm:^2.6.10"
   peerDependencies:
-    "@biomejs/biome": ^2.0.0
+    "@biomejs/biome": ^2.6.10
   languageName: unknown
   linkType: soft
 
