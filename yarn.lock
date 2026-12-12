@@ -388,7 +388,7 @@ __metadata:
     "@lerna-lite/version": "npm:^5.9.1"
     "@types/node": "npm:^26.6.11"
     conventional-changelog-conventionalcommits: "npm:^10.4.1"
-    eslint: "npm:^10.16.0"
+    eslint: "npm:^10.17.0"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^17.7.0"
     ts-node: "npm:^10.9.2"
@@ -421,13 +421,13 @@ __metadata:
     "@chyzwar/tsconfig": "npm:^0.4.0"
     "@eslint/js": "npm:^10.0.1"
     "@stylistic/eslint-plugin": "npm:^6.1.0"
-    eslint: "npm:^10.16.0"
+    eslint: "npm:^10.17.0"
     eslint-plugin-jest: "npm:^29.17.2"
     globals: "npm:^17.15.0"
     typescript: "npm:^6.0.3"
     typescript-eslint: "npm:^8.75.0"
   peerDependencies:
-    eslint: ^10.0.0
+    eslint: ^10.17.0
     typescript: ^6.0.0
   languageName: unknown
   linkType: soft
@@ -492,7 +492,7 @@ __metadata:
     "@chyzwar/eslint-config": "npm:^0.9.1"
     "@chyzwar/tsconfig": "npm:^0.4.0"
     "@types/node": "npm:^26.6.11"
-    eslint: "npm:^10.16.0"
+    eslint: "npm:^10.17.0"
     picocolors: "npm:^1.1.1"
     typescript: "npm:^6.0.3"
     vite: "npm:^8.4.1"
@@ -511,7 +511,7 @@ __metadata:
     "@chyzwar/eslint-config": "npm:^0.9.1"
     "@chyzwar/tsconfig": "npm:^0.4.0"
     "@types/node": "npm:^26.6.11"
-    eslint: "npm:^10.16.0"
+    eslint: "npm:^10.17.0"
     typescript: "npm:^6.0.3"
   peerDependencies:
     "@types/node": "> 20.0.0"
@@ -3365,6 +3365,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"eslint-scope@npm:^9.1.3":
+  version: 9.1.3
+  resolution: "eslint-scope@npm:9.1.3"
+  dependencies:
+    "@types/estree": "npm:^1.0.8"
+    estraverse: "npm:^5.2.0"
+  checksum: 10c2/ae053afafa60d676bf3837614c75dc7399d309cb6044f4b63328a3a32055c810d197642c5948a7043ce663272112a33ddfb2fea05b0df931c57f2d15c204bd96
+  languageName: node
+  linkType: hard
+
 "eslint-visitor-keys@npm:^3.4.3":
   version: 3.4.3
   resolution: "eslint-visitor-keys@npm:3.4.3"
@@ -3428,6 +3438,51 @@ __metadata:
   bin:
     eslint: bin/eslint.js
   checksum: 10c2/c881f4f33137f4965ab966ef19c116115d143b7a08acf9417da7f6d1990c3538438622be2dfe1eb71ab7d8ba96c9ebbd2ec309f143611e9bfc05bb53677a41ae
+  languageName: node
+  linkType: hard
+
+"eslint@npm:^10.17.0":
+  version: 10.17.0
+  resolution: "eslint@npm:10.17.0"
+  dependencies:
+    "@eslint-community/eslint-utils": "npm:^4.8.0"
+    "@eslint-community/regexpp": "npm:^4.12.2"
+    "@eslint/config-array": "npm:^0.23.7"
+    "@eslint/config-helpers": "npm:^0.7.0"
+    "@eslint/core": "npm:^1.2.1"
+    "@eslint/plugin-kit": "npm:^0.7.3"
+    "@humanfs/node": "npm:^0.16.8"
+    "@humanwhocodes/module-importer": "npm:^1.0.1"
+    "@humanwhocodes/retry": "npm:^0.4.2"
+    "@types/estree": "npm:^1.0.6"
+    ajv: "npm:^6.14.0"
+    cross-spawn: "npm:^7.0.6"
+    debug: "npm:^4.3.2"
+    escape-string-regexp: "npm:^4.0.0"
+    eslint-scope: "npm:^9.1.3"
+    eslint-visitor-keys: "npm:^5.0.1"
+    espree: "npm:^11.2.0"
+    esquery: "npm:^1.7.0"
+    esutils: "npm:^2.0.2"
+    fast-deep-equal: "npm:^3.1.3"
+    file-entry-cache: "npm:11.1.5 || >11.1.6 <12"
+    find-up: "npm:^5.0.0"
+    glob-parent: "npm:^6.0.2"
+    ignore: "npm:^5.2.0"
+    imurmurhash: "npm:^0.1.4"
+    is-glob: "npm:^4.0.0"
+    json-stable-stringify-without-jsonify: "npm:^1.0.1"
+    minimatch: "npm:^11.0.5"
+    natural-compare: "npm:^1.4.0"
+    optionator: "npm:^0.9.3"
+  peerDependencies:
+    jiti: "*"
+  peerDependenciesMeta:
+    jiti:
+      optional: true
+  bin:
+    eslint: bin/eslint.js
+  checksum: 10c2/183960203579f5d0b85821983826750dca5f52dd869a3169fc34f48bb647d84aad431abde2aea70318517a02ed6164a0099d676227691c4a59c1c134e8249c0d
   languageName: node
   linkType: hard
 
