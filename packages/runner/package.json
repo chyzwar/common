@@ -2,7 +2,7 @@
   "name": "@chyzwar/runner",
   "version": "0.14.4",
   "engines": {
-    "node": ">= 22.18"
+    "node": ">= 22.24.0"
   },
   "repository": {
     "type": "git",
