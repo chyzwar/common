@@ -21,6 +21,7 @@ function lint(config: string): string[] {
 describe("presets", () => {
   it("node runs type-aware rules, and vitest rules only on test files", () => {
     expect(lint("oxlint.config.ts")).toEqual([
+      "src/format.tsx @stylistic(list-style)",
       "src/format.tsx @stylistic(quotes)",
       "src/math.test.ts vitest(expect-expect)",
       "src/math.test.ts vitest(no-focused-tests)",
@@ -28,9 +29,9 @@ describe("presets", () => {
     ]);
   });
 
-  it("keeps hand-made line breaks, aligned values and inline JSX text", () => {
+  it("splits a wrapped list, but keeps aligned values and inline JSX text", () => {
     const format = lint("oxlint.config.ts").filter(line => line.startsWith("src/format.tsx"));
-    expect(format).toEqual(["src/format.tsx @stylistic(quotes)"]);
+    expect(format).toEqual(["src/format.tsx @stylistic(list-style)", "src/format.tsx @stylistic(quotes)"]);
   });
 
   it("allows CommonJS and untyped imports in plain JavaScript", () => {

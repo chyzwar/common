@@ -437,7 +437,7 @@ __metadata:
   resolution: "@chyzwar/oxlint-config@workspace:packages/oxlint-config"
   dependencies:
     "@chyzwar/tsconfig": "npm:^0.4.0"
-    "@stylistic/eslint-plugin": "npm:^5.10.0"
+    "@stylistic/eslint-plugin": "npm:^6.1.0"
     "@types/node": "npm:^26.6.11"
     oxlint: "npm:^1.97.0"
     oxlint-tsgolint: "npm:^7.0.2009"
