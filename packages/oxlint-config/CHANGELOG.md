@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [0.3.0](https://github.com/chyzwar/common/compare/%40chyzwar%2Foxlint-config%400.2.2...%40chyzwar%2Foxlint-config%400.3.0) (2026-12-26)
+
+### ⚠ BREAKING CHANGES
+
+* **oxlint-config:** both presets now run [@stylistic](https://github.com/stylistic) on TypeScript files (double
+  quotes, semicolons, two spaces). A project formatted by oxfmt has to pick one.
+
+### Features
+
+* **oxlint-config:** format with [@stylistic](https://github.com/stylistic) and move shared project overrides into the presets ([e0947d7](https://github.com/chyzwar/common/commit/e0947d7a17eb7d32f131f6df10dd3fedff4395ff)) - by @chyzwar
+* **oxlint-config:** run [@stylistic](https://github.com/stylistic) 6 with its list-style rule ([80bebd5](https://github.com/chyzwar/common/commit/80bebd513ee0d67b8536b3134b2995fc05831c55)) - by @chyzwar
+
 ## [0.2.2](https://github.com/chyzwar/common/compare/%40chyzwar%2Foxlint-config%400.2.1...%40chyzwar%2Foxlint-config%400.2.2) (2026-12-08)
 
 ### Bug Fixes
