@@ -1,6 +1,7 @@
-export const levels = [
+export const levels = ["debug", "info", "error"];
+
+export const wrapped = [
   "debug", "info",
-  "error",
 ];
 
 export const colors = {

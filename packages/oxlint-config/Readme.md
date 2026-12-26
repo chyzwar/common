@@ -13,7 +13,7 @@ Both presets include:
 - every typescript rule oxlint implements (typescript-eslint `all` + `strictTypeChecked`), with the same exceptions as the ESLint preset
 - type-aware linting through `oxlint-tsgolint`
 - eslint-plugin-jest's recommended set on `*.test.ts(x)`, through oxlint's `vitest` plugin
-- `@stylistic` on `*.ts(x)`: double quotes, semicolons, two spaces. Line breaks stay as written, and values may be aligned in a column. The plugin comes with the preset
+- `@stylistic` on `*.ts(x)`: double quotes, semicolons, two spaces. A list stays on one line or puts every item on its own, and values may be aligned in a column. The plugin comes with the preset
 - `any` allowed in plain JavaScript, which sits outside every tsconfig
 
 Differences from `@chyzwar/eslint-config`:
