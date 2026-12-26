@@ -1,6 +1,6 @@
 # @chyzwar/oxlint-config
 
-Oxlint presets that mirror `@chyzwar/eslint-config` with oxc's native rules: no JS plugins.
+Oxlint presets that mirror `@chyzwar/eslint-config`: oxc's native rules, plus `@stylistic` for formatting.
 
 ## Presets
 
@@ -13,14 +13,18 @@ Both presets include:
 - every typescript rule oxlint implements (typescript-eslint `all` + `strictTypeChecked`), with the same exceptions as the ESLint preset
 - type-aware linting through `oxlint-tsgolint`
 - eslint-plugin-jest's recommended set on `*.test.ts(x)`, through oxlint's `vitest` plugin
+- `@stylistic` on `*.ts(x)`: double quotes, semicolons, two spaces. Line breaks stay as written, and values may be aligned in a column. The plugin comes with the preset
+- `any` allowed in plain JavaScript, which sits outside every tsconfig
 
 Differences from `@chyzwar/eslint-config`:
 
 - `no-use-before-define` allows calling function declarations above their definition (`functions: false`)
 - `init-declarations` is off, and so are two rules that contradict others in typescript-eslint's `all`: `typescript/non-nullable-type-assertion-style` (against `no-non-null-assertion`) and `typescript/require-await` (against `promise-function-async`)
-- test files allow `typeof import("./module")` annotations and empty functions
+- test files allow `typeof import("./module")` annotations, empty functions, conditional expects and `toThrow()` without a message
+- `typescript/no-unsafe-class-instance-assignment` is off: plain objects may stand in for class instances
+- `react` allows components a `role` or `autoFocus` prop of their own, and throwing TanStack Router's `redirect()` and `notFound()`
 
-Not carried over: `@stylistic` (format with [oxfmt](https://oxc.rs/docs/guide/usage/formatter.html), whose defaults match it: double quotes, semicolons), and `naming-convention`, `typedef`, `no-type-alias`, which oxlint does not implement.
+Not carried over: `naming-convention`, `typedef`, `no-type-alias`, which oxlint does not implement.
 
 ## Installation
 

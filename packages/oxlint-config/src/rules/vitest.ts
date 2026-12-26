@@ -11,7 +11,8 @@ export default {
     "vitest/expect-expect": "warn",
     "vitest/no-alias-methods": "error",
     "vitest/no-commented-out-tests": "warn",
-    "vitest/no-conditional-expect": "error",
+    // Table-driven tests branch on the outcome a row expects
+    "vitest/no-conditional-expect": "off",
     "vitest/no-disabled-tests": "warn",
     "vitest/no-focused-tests": "error",
     "vitest/no-identical-title": "error",
@@ -27,6 +28,7 @@ export default {
     "vitest/valid-title": "error",
     // Outside the jest set, and untyped mocks are fine in tests
     "vitest/require-mock-type-parameters": "off",
+    "vitest/require-to-throw-message": "off",
     // `typeof import("./module")` types vi.importActual and vi.mock factories
     "typescript/consistent-type-imports": ["error", { disallowTypeAnnotations: false }],
     // Noop mocks
