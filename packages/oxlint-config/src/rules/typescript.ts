@@ -69,7 +69,6 @@ export default {
   "typescript/no-unsafe-argument": "error",
   "typescript/no-unsafe-assignment": "error",
   "typescript/no-unsafe-call": "error",
-  "typescript/no-unsafe-class-instance-assignment": "error",
   "typescript/no-unsafe-declaration-merging": "error",
   "typescript/no-unsafe-enum-assignment": "error",
   "typescript/no-unsafe-enum-comparison": "error",
@@ -132,6 +131,8 @@ export default {
   // Does not play nicely with Promise<void>
   "typescript/no-invalid-void-type": "off",
   "typescript/no-unsafe-type-assertion": "off",
+  // SDK payloads and domain errors are plain shapes, not instances
+  "typescript/no-unsafe-class-instance-assignment": "off",
   // Demands `x!`, which no-non-null-assertion forbids
   "typescript/non-nullable-type-assertion-style": "off",
   "typescript/prefer-enum-initializers": "off",

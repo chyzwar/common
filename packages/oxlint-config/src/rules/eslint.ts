@@ -24,6 +24,7 @@ export default {
   "max-params": ["error", { max: 5 }],
   "no-array-constructor": "error",
   "no-empty-function": "error",
+  "no-loop-func": "error",
   "no-shadow": ["error", {
     ignoreTypeValueShadow: true,
     ignoreFunctionTypeParameterNameValueShadow: true,

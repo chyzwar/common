@@ -17,10 +17,11 @@ quasi-breaking: land them deliberately and release a new version via Lerna so co
   live in `packages/eslint-config/rules/*.js` (`typescript.js`, `eslint.js`, `stylistic.js`,
   `esm.js`, `jest.js`). Layered on top of `eslint.configs.recommended` + `typescript-eslint`
   (`all` + `strictTypeChecked`), then the local `rules/` overrides win.
-- `@chyzwar/oxlint-config` — oxlint presets mirroring the ESLint ones with native oxc rules only (no
-  `jsPlugins`). Entry points `./node` and `./react`, written in TypeScript and built to `lib/` because
-  consumers import them from `oxlint.config.ts`; rule lists in `src/rules/*.ts`. `test/` lints a fixture
-  through the built presets, so it also catches rules oxlint renames.
+- `@chyzwar/oxlint-config` — oxlint presets mirroring the ESLint ones with native oxc rules, plus
+  `@stylistic` as the only `jsPlugins` entry. Entry points `./node` and `./react`, written in TypeScript
+  and built to `lib/` because consumers import them from `oxlint.config.ts`; rule lists in
+  `src/rules/*.ts`. `test/` lints a fixture through the built presets, so it also catches rules oxlint
+  renames.
 - `@chyzwar/biome-config` — shared Biome config.
 - `@chyzwar/tsconfig` — shared `tsconfig` bases.
 - `@chyzwar/runner` — task runner (the one Sancho's `runner.config.ts` drives via `bun`).
